@@ -293,10 +293,12 @@
         "Capello"
       ],
       "birthDate": "1886-02-07",
+      "deathDate": "1958-12-23"
       "sources": [
-        "S32"
+        "S32",
+        "S47"
       ],
-      "notes": "Viveva presso l'Istituto dei Caissotti."
+      "notes": "Viveva presso l'Istituto dei Caissotti. Non presente nella lapide ma sepolta per terra"
     },
     {
       "id": "P5",
@@ -434,10 +436,12 @@
         "Capello"
       ],
       "birthDate": "1889-04-28",
+      "deathDate": "1947-02-21"
       "sources": [
-        "S41"
+        "S41",
+        "S47"
       ],
-      "notes": "Sposò Michele Martinelli (?) il 25/02/1927 a San Martino Asti."
+      "notes": "Sposò Michele Martinelli (?) il 25/02/1927 a San Martino Asti. Non presente su lapide ma sepolta in terra"
     },
     {
       "id": "P19",
