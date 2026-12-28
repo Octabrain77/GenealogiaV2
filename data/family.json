@@ -90,7 +90,11 @@
       "id": "P2",
       "givenName": "Rosa",
       "surname": "Gerbi",
-      "notes": "Mancante nella tomba di famiglia. Sposata con Capello Giuseppe"
+      "deathDate": "1929",
+      "sources": [
+        "S47"
+      ],
+      "notes": "Lapide mancante nella tomba di famiglia ma presente nella terra. Sposata con Capello Giuseppe"
     },
     {
       "id": "P106",
@@ -1177,13 +1181,23 @@
       ],
       "file": "P235/P235_Raviola_Renato_1936_Lapide.jpg"
     },
-    {"id": "S46",
+    {
+      "id": "S46",
       "type": "death-record",
       "title": "Ricordo partecipazione morte",
       "persons": [
         "P234"
       ],
       "file": "P234/P234_CAPPELLO_Imelda_1943_Ricordo_Morte.jpg"
+    },
+    {
+      "id": "S47",
+      "type": "death-record",
+      "title": "Cronologia tumulazioni tomba famiglia",
+      "persons": [
+        "P2"
+      ],
+      "file": "P2/P2_Cronologia_tumulazioni_tomba_famiglia.jpg"
     }
   ]
 }
